@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>학생관리</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>학생관리</h1>
+<div class="actions">
+<button id="exportBtn">내보내기</button>
+<label class="btn">가져오기<input type="file" id="importFile" accept=".json" hidden></label>
+<button id="sampleBtn">샘플 보기</button>
+</div></header>
+<nav id="tabs">
+<button data-tab="students" class="on">명단·반배정</button>
+<button data-tab="scores">성적</button>
+<button data-tab="attend">출결·과제</button>
+<button data-tab="notes">상담 메모</button>
+</nav>
+<main id="view"></main>
+<script type="module" src="js/app.js"></script>
+</body></html>
