@@ -17,3 +17,10 @@ form{display:grid;gap:8px}
 table{width:100%;border-collapse:collapse;font-size:14px}
 td,th{padding:8px 4px;border-bottom:1px solid #f0f0f0;text-align:left}
 .del{color:#dc2626;border:none;background:none;min-height:44px}
+.chip{min-height:44px;padding:8px 10px;margin:2px;border-radius:999px}
+.chip.on{background:#2563eb;color:#fff;border-color:#2563eb}
+.link{border:none;background:none;color:#2563eb;font-weight:600;padding:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:8px}
+.chart{display:flex;align-items:flex-end;gap:4px;height:90px;margin:10px 0}
+.bar{flex:1;background:#2563eb;border-radius:4px 4px 0 0;min-height:4px}
+@media(max-width:480px){.row{grid-template-columns:1fr}table{font-size:13px}}
